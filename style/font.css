@@ -1,0 +1,22 @@
+@font-face{
+    font-family: 'Iranyekanregular';
+    src: url(../font/iranyekanwebregular.woff);
+}
+@font-face{
+    font-family: 'Iranyekanmedium';
+    src: url(../font/iranyekanwebmedium.woff);
+}
+@font-face {
+    font-family: 'YekanBakhmedium';
+    src: url(../font/YekanBakhMedium.woff);
+}
+
+@font-face {
+    font-family: 'YekanBakhbold';
+    src: url(../font/YekanBakhBold.woff);
+}
+
+@font-face {
+    font-family: 'YekanBakhheavy';
+    src: url(../font/YekanBakhHeavy.woff);
+}
